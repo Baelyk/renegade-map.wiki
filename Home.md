@@ -1,0 +1,1 @@
+Welcome to the Renegade Islands Alliance map wiki! This is not so much a wiki about the map, but about the running of the map. This includes requests, interactive map info, and the like.
