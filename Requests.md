@@ -18,3 +18,11 @@
 
 ## Request management
 Once you have made your request you should just need to wait for approval, and then it will be included in the next update. However, there is a chance you will need to answer some questions or it will be rejected.
+
+Once your request has been accepted, it will be assigned (to me). Once I have committed to adding it to the map in a specific update, it will be added to that update's milestone.
+
+If there are any questions, I will respond to the issue with them. Please respond to them there. If you do not respond to them soon enough I might reject your request, or if I am feeling nice, try to contact you some other way.
+
+If your request has been rejected, I will tag it as `Rejected` and post why. I may or may not lock the request.
+
+Once the request has been included in an update I will close it.
