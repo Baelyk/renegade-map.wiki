@@ -8,7 +8,7 @@
 3. Export the `current.svg` file with the Ocean, Geography, Country, and Lake layers.
 4. [Optimize](https://jakearchibald.github.io/svgomg/) the SVG.
 5. Fix the `viewbox` attribute capitalization.
-6. Include the SVG in `index.html`.
+6. Include the SVG in `index.html`. Remove the styling in `<defs>`.
 7. Export `political.png` with the Ocean, Geography, Country, and Lake layers.
 8. Export `politicalnames.png` with the Ocean, Geography, Country, Lake, and Country Name layers.
 9. Include duplicates of `political.png` and `politicalnames.png` suffixed with the update version in the archives.
