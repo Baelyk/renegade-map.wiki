@@ -1,5 +1,9 @@
 Note: If your nations CTEs or leaves the RIA before your request is fulfilled, the request is canceled. Also note that if your nation has a spot on the map and CTEs, it may be removed.
 
+To qualify for a map spot you must have posted at least five times on the RMB in the 30 days at the time of fulfillment, as well as government activity within the last ten days.
+
+Feel free to appeal the request cancelation by re-opening the issue.
+
 ## How to make a request
 1. Download the [latest political map](https://raw.githubusercontent.com/Baelyk/renegade-map/master/img/raster/political.png).
 2. Open the map in a image editor (something like Preview or Paint).
