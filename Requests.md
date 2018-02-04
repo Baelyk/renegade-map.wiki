@@ -13,7 +13,7 @@ Feel free to appeal the request cancelation by re-opening the issue.
 ### Add a country:
 5. Title it "Add \<the name of the country\>".
 6. Upload the map with your request.
-7. Add any additional information that you think is necessary.
+7. Add any additional information that you think is necessary. (E.g. Capital, major cities, major road or railways)
 8. Submit the issue.
 
 ### Modify a country:
